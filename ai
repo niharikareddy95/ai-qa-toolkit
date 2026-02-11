@@ -1,0 +1,18 @@
+# ==============================================
+#  AI + PYTHON QA TOOLKIT
+# ==============================================
+
+# Folder Structure:
+# ai-qa-toolkit/
+# │
+# ├── test_case_generator.py
+# ├── bug_description_generator.py
+# ├── adb_log_analyzer.py
+
+# ==============================================
+# test_case_generator.py
+# ==============================================
+
+import openai
+
+# NOTE: Replace with your own API key
